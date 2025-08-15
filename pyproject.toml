@@ -1,0 +1,14 @@
+[project]
+name = "eck-talkmoves-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "edu-convokit>=0.4.0",
+    "ipykernel>=6.30.1",
+    "ipywidgets>=8.1.7",
+    "jupyter>=1.1.1",
+    "loguru>=0.7.3",
+    "unidecode>=1.4.0",
+]
